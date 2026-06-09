@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 灯泡图标简化版 -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M54,28c-8.84,0,-16,7.16,-16,16c0,5.87,3.16,10.98,7.86,13.68C48.06,58.96,50,61.35,50,64v6h8v-6c0,-2.65,1.94,-5.04,4.14,-6.32C66.84,54.98,70,49.87,70,44C70,35.16,62.84,28,54,28z"/>
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M48,74h12v4c0,2.21,-1.79,4,-4,4h-4c-2.21,0,-4,-1.79,-4,-4v-4z"/>
+</vector>
